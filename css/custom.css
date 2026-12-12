@@ -528,3 +528,28 @@ code {
 .contributor-affiliation {
   color: var(--muted);
 }
+
+/*
+ * Research page (/research/)
+ * Each study is a plain-language description followed by its reference. The
+ * reference is set in the caption sans-serif, smaller and ruled on the left,
+ * with extra space after it so it closes the entry instead of reading as the
+ * next paragraph. Body color rather than --muted, which is too faint for text
+ * people read in full. Long DOIs may break anywhere so they never overflow a
+ * phone screen.
+ */
+.article-entry p.citation {
+  margin: 0 0 30px;
+  padding-left: 14px;
+  border-left: 3px solid var(--border-strong);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+/* The outside-research lists use the same description-then-reference blocks,
+   which mark each entry on their own, so the bullets go. */
+.research-list {
+  list-style: none;
+  padding-left: 0;
+}
